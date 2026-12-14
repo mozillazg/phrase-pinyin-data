@@ -12144,6 +12144,7 @@
 喜好: xǐ hào
 喜帖: xǐ tiě
 喜怒哀乐: xǐ nù āi lè
+喜欢: xǐ huan
 喜溢眉梢: xǐ yì méi shāo
 喜盈门: xǐ yíng mén
 喜结良缘: xǐ jié liáng yuán
@@ -12887,7 +12888,7 @@
 地质年代: dì zhì nián dài
 地轴: dì zhóu
 地边: dì biān
-地道: dì dào
+地道: dì dao
 地道战: dì dào zhàn
 地邻: dì lín
 地铁: dì tiě
@@ -13786,7 +13787,7 @@
 大大咧咧: dà dà liē liē
 大大落落: dà dà luò luò
 大天白日: dà tiān bái rì
-大夫: dà fū
+大夫: dài fu
 大失人望: dà shī rén wàng
 大失所望: dà shī suǒ wàng
 大头: dà tóu
@@ -15935,6 +15936,7 @@
 客家方言: kè jiā fāng yán
 客家话: kè jiā huà
 客座教授: kè zuò jiào shòu
+客气: kè qi
 客票: kè piào
 客观: kè guān
 客观上: kè guān shàng
@@ -21289,6 +21291,7 @@
 招亲: zhāo qīn
 招供: zhāo gòng
 招办: zhāo bàn
+招呼: zhāo hu
 招女婿: zhāo nǚ xù
 招干: zhāo gàn
 招待: zhāo dài
@@ -23876,6 +23879,7 @@
 时令病: shí lìng bìng
 时价: shí jià
 时会: shí huì
+时候: shí hou
 时兴: shí xīng
 时分: shí fēn
 时区: shí qū
@@ -29005,7 +29009,7 @@
 滴虫: dī chóng
 滴露研朱: dī lù yán zhū
 滴露研珠: dī lù yán zhū
-漂亮: piào liàng
+漂亮: piào liang
 漂亮话: piào liàng huà
 漂儿: piāo ér
 漂染: piǎo rǎn
@@ -36476,7 +36480,7 @@
 舒卷: shū juǎn
 舒头探脑: shū tóu tàn nǎo
 舒散: shū sàn
-舒服: shū fú
+舒服: shū fu
 舒松: shū sōng
 舒筋活血: shū jīn huó xuè
 舔食: tiǎn shí
@@ -36755,7 +36759,7 @@
 苗头: miáo tou
 苗寨: miáo zhài
 苗期: miáo qī
-苗条: miáo tiáo
+苗条: miáo tiao
 苗而不秀: miáo ér bù xiù
 苗语: miáo yǔ
 苛刻: kē kè
@@ -39011,7 +39015,7 @@
 认敌作父: rèn dí zuò fù
 认知: rèn zhī
 认知科学: rèn zhī kē xué
-认识: rèn shí
+认识: rèn shi
 认识论: rèn shí lùn
 认负: rèn fù
 认贼为子: rèn zéi wéi zǐ

@@ -917,3 +917,16 @@
 九重闺: jiǔ chóng guī
 九重阁: jiǔ chóng gé
 浮栅: fú shān
+# 以下 10 条按《普通话水平测试用必读轻声词语表》（545 条）校正
+# 依据：https://www.cjpt.edu.cn/yywz/2024_03/22_17/content-18158.html
+# 轻声音节按表内规则「注音不标调号」，如 大夫 dàifu
+大夫: dài fu
+地道: dì dao
+客气: kè qi
+苗条: miáo tiao
+漂亮: piào liang
+认识: rèn shi
+时候: shí hou
+舒服: shū fu
+喜欢: xǐ huan
+招呼: zhāo hu
