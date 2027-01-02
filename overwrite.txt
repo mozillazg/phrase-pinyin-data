@@ -917,3 +917,81 @@
 九重闺: jiǔ chóng guī
 九重阁: jiǔ chóng gé
 浮栅: fú shān
+# 「朴」表示朴素、质朴时读 pǔ，只有作姓氏时读 piáo
+勤朴: qín pǔ
+古朴: gǔ pǔ
+拙朴: zhuō pǔ
+敦朴: dūn pǔ
+浑朴: hún pǔ
+简朴: jiǎn pǔ
+素朴: sù pǔ
+纯朴: chún pǔ
+诚朴: chéng pǔ
+质朴: zhì pǔ
+醇朴: chún pǔ
+# 「还」表示归还时读 huán
+抵还: dǐ huán
+摊还: tān huán
+还帐: huán zhàng
+还政: huán zhèng
+还款: huán kuǎn
+还田: huán tián
+# 「都」表示都城、大城市以及用于译名时读 dū
+三徙成都: sān xǐ chéng dū
+冥漠之都: míng mò zhī dū
+昌都县: chāng dū xiàn
+洪都拉斯: hóng dū lā sī
+清都紫府: qīng dū zǐ fǔ
+清都紫微: qīng dū zǐ wēi
+清都绛阙: qīng dū jiàng què
+研京练都: yán jīng liàn dū
+通邑大都: tōng yì dà dū
+通都大埠: tōng dū dà bù
+通都巨邑: tōng dū jù yì
+都柏林: dū bó lín
+鸿都买第: hóng dū mǎi dì
+# 「曾」表示曾经时读 céng
+何曾: hé céng
+几曾: jǐ céng
+可曾: kě céng
+# 「重」表示重新、重复时读 chóng
+重楼: chóng lóu
+重茬: chóng chá
+重结晶: chóng jié jīng
+重装: chóng zhuāng
+重设: chóng shè
+# 避免受上面的「重装」「重设」影响
+重装备: zhòng zhuāng bèi
+重装甲: zhòng zhuāng jiǎ
+重设备: zhòng shè bèi
+重装部队: zhòng zhuāng bù duì
+重装步兵: zhòng zhuāng bù bīng
+# 其他多音字词语
+不得了: bù dé liǎo
+不粘锅: bù zhān guō
+乐句: yuè jù
+人生朝露: rén shēng zhāo lù
+仙乐: xiān yuè
+刨工: bào gōng
+剥除: bō chú
+单姓: dān xìng
+大堡礁: dà bǎo jiāo
+大黄鱼: dà huáng yú
+层出叠见: céng chū dié xiàn
+层见叠出: céng xiàn dié chū
+怪模怪样: guài mú guài yàng
+暴晒: bào shài
+栏栅: lán zhà
+漯河: luò hé
+玄参: xuán shēn
+秦桧: qín huì
+绑扎: bǎng zā
+肥差: féi chāi
+薄膜: bó mó
+薪给: xīn jǐ
+解法: jiě fǎ
+调档: diào dàng
+跑了和尚跑不了庙: pǎo le hé shàng pǎo bù liǎo miào
+释迦牟尼: shì jiā móu ní
+长机: zhǎng jī
+马尾: mǎ wěi

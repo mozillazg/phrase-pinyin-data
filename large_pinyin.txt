@@ -3927,7 +3927,7 @@
 三徐: sān xú
 三得利: sān dé lì
 三徙成国: sān xǐ chéng guó
-三徙成都: sān xǐ chéng dōu
+三徙成都: sān xǐ chéng dū
 三徙教: sān xǐ jiào
 三微: sān wēi
 三德: sān dé
@@ -7264,7 +7264,7 @@
 不得不尔: bù dé bù ěr
 不得不鉏: bù dé bù chú
 不得不锄: bù dé bù chú
-不得了: bù dé le
+不得了: bù dé liǎo
 不得人心: bù dé rén xīn
 不得体地: bù dé tǐ de
 不得便: bù dé biàn
@@ -8158,7 +8158,7 @@
 不籍: bù jí
 不类: bù lèi
 不粒: bù lì
-不粘锅: bù nián guō
+不粘锅: bù zhān guō
 不精: bù jīng
 不精密地: bù jīng mì de
 不精确地: bù jīng què de
@@ -15978,7 +15978,7 @@
 乐华梅兰: lè huá méi lán
 乐卿: lè qīng
 乐县: lè xiàn
-乐句: lè jù
+乐句: yuè jù
 乐只: lè zhī
 乐名: lè míng
 乐员: lè yuán
@@ -24472,7 +24472,7 @@
 人生如朝露: rén shēng rú zhāo lù
 人生如梦: rén shēng rú mèng
 人生导师: rén shēng dǎo shī
-人生朝露: rén shēng cháo lù
+人生朝露: rén shēng zhāo lù
 人生自古谁无死: rén shēng zì gǔ shéi wú sǐ
 人生若寄: rén shēng ruò jì
 人生观: rén shēng guān
@@ -25900,7 +25900,7 @@
 付钱: fù qián
 仙丹: xiān dān
 仙主: xiān zhǔ
-仙乐: xiān lè
+仙乐: xiān yuè
 仙乡: xiān xiāng
 仙书: xiān shū
 仙书云篆: xiān shū yún zhuàn
@@ -30990,7 +30990,7 @@
 何日: hé rì
 何时: hé shí
 何暇: hé xiá
-何曾: hé zēng
+何曾: hé céng
 何有: hé yǒu
 何有乡: hé yǒu xiāng
 何期: hé qī
@@ -48249,7 +48249,7 @@
 冥海: míng hǎi
 冥漠: míng mò
 冥漠之乡: míng mò zhī xiāng
-冥漠之都: míng mò zhī dōu
+冥漠之都: míng mò zhī dū
 冥火: míng huǒ
 冥灭: míng miè
 冥灵: míng líng
@@ -50751,7 +50751,7 @@
 几所: jǐ suǒ
 几政: jǐ zhèng
 几时: jǐ shí
-几曾: jǐ zēng
+几曾: jǐ céng
 几望: jǐ wàng
 几权: jǐ quán
 几杖: jǐ zhàng
@@ -55254,7 +55254,7 @@
 刨削: páo xuē
 刨头: bào tóu
 刨子: bào zǐ
-刨工: páo gōng
+刨工: bào gōng
 刨平: bào píng
 刨床: bào chuáng
 刨木板: bào mù bǎn
@@ -57619,7 +57619,7 @@
 剥辱: bāo rǔ
 剥运: bāo yùn
 剥采比: bō cǎi bǐ
-剥除: bāo chú
+剥除: bō chú
 剥露: bāo lù
 剥面皮: bāo miàn pí
 剥麻: bāo má
@@ -60152,7 +60152,7 @@
 勤效: qín xiào
 勤敏: qín mǐn
 勤旧: qín jiù
-勤朴: qín piáo
+勤朴: qín pǔ
 勤杂: qín zá
 勤杂人员: qín zá rén yuán
 勤杂工: qín zá gōng
@@ -64271,7 +64271,7 @@
 单外: dān wài
 单夫只妇: dān fū zhī fù
 单套: dān tào
-单姓: shàn xìng
+单姓: dān xìng
 单子: dān zi
 单子叶: dān zǐ yè
 单子叶植物: dān zi yè zhí wù
@@ -71918,7 +71918,7 @@
 古月轩: gǔ yuè xuān
 古木参天: gǔ mù cān tiān
 古本: gǔ běn
-古朴: gǔ piáo
+古朴: gǔ pǔ
 古来: gǔ lái
 古杰拉尔: gǔ jié lā ěr
 古杰拉特邦: gǔ jié lā tè bāng
@@ -72870,7 +72870,7 @@
 可是么: kě shì mǒ
 可是很快地: kě shì hěn kuài de
 可更好地: kě gèng hǎo de
-可曾: kě zēng
+可曾: kě céng
 可替换地: kě tì huàn de
 可有可无: kě yǒu kě wú
 可望: kě wàng
@@ -95644,7 +95644,7 @@
 大域: dà yù
 大埠: dà bù
 大堂: dà táng
-大堡礁: dà pù jiāo
+大堡礁: dà bǎo jiāo
 大堤: dà dī
 大堤曲: dà dī qǔ
 大填: dà tián
@@ -97297,7 +97297,7 @@
 大黄: dà huáng
 大黄冠啄木鸟: dà huáng guān zhuó mù niǎo
 大黄蜂: dà huáng fēng
-大黄鱼: dài huáng yú
+大黄鱼: dà huáng yú
 大鼓: dà gǔ
 大鼓书: dà gǔ shū
 大鼜: dà qì
@@ -119700,7 +119700,7 @@
 层冰: céng bīng
 层出: céng chū
 层出不穷: céng chū bù qióng
-层出叠见: céng chū dié jiàn
+层出叠见: céng chū dié xiàn
 层出迭见: céng chū dié jiàn
 层压: céng yā
 层压式推销: céng yā shì tuī xiāo
@@ -119771,7 +119771,7 @@
 层级: céng jí
 层罗: céng luó
 层覆: céng fù
-层见叠出: céng jiàn dié chū
+层见叠出: céng xiàn dié chū
 层见迭出: céng xiàn dié chū
 层见错出: céng jiàn cuò chū
 层观: céng guān
@@ -143181,7 +143181,7 @@
 怪杰: guài jié
 怪样: guài yàng
 怪样儿: guài yàng er
-怪模怪样: guài mó guài yàng
+怪模怪样: guài mú guài yàng
 怪民: guài mín
 怪气: guài qì
 怪涩: guài sè
@@ -158513,7 +158513,7 @@
 抵近: dǐ jìn
 抵近射击: dǐ jìn shè jī
 抵近攻击: dǐ jìn gōng jī
-抵还: dǐ hái
+抵还: dǐ huán
 抵遏: dǐ è
 抵销: dǐ xiāo
 抵阂: dǐ hé
@@ -160249,7 +160249,7 @@
 拙易: zhuō yì
 拙昧: zhuō mèi
 拙木: zhuō mù
-拙朴: zhuō piáo
+拙朴: zhuō pǔ
 拙浅: zhuō qiǎn
 拙涩: zhuō sè
 拙滞: zhuō zhì
@@ -167971,7 +167971,7 @@
 摊薄: tān báo
 摊薄后每股盈利: tān bó hòu měi gǔ yíng lì
 摊贩: tān fàn
-摊还: tān hái
+摊还: tān huán
 摊钱: tān qián
 摊销: tān xiāo
 摊鸡蛋: tān jī dàn
@@ -172015,7 +172015,7 @@
 敦晓: dūn xiǎo
 敦本: dūn běn
 敦本务实: dūn běn wù shí
-敦朴: dūn piáo
+敦朴: dūn pǔ
 敦比: dūn bǐ
 敦水: dūn shuǐ
 敦洁: dūn jié
@@ -180736,7 +180736,7 @@
 昌邑区: chāng yì qū
 昌邑市: chāng yì shì
 昌都: chāng dū
-昌都县: chāng dōu xiàn
+昌都县: chāng dū xiàn
 昌都市: chāng dū shì
 昌门: chāng mén
 昌阜: chāng fù
@@ -185343,7 +185343,7 @@
 暴新鲜: bào xīn xiān
 暴明: bào míng
 暴显: bào xiǎn
-暴晒: pù shài
+暴晒: bào shài
 暴晴: bào qíng
 暴暴: bào bào
 暴暵: bào hàn
@@ -198062,7 +198062,7 @@
 栏杆: lán gān
 栏架: lán jià
 栏柜: lán guì
-栏栅: lán shān
+栏栅: lán zhà
 栏楯: lán shǔn
 栏榥: lán huàng
 栏槛: lán kǎn
@@ -217909,7 +217909,7 @@
 洪造: hóng zào
 洪郁: hóng yù
 洪都: hóng dōu
-洪都拉斯: hóng dōu lā sī
+洪都拉斯: hóng dū lā sī
 洪醉: hóng zuì
 洪量: hóng liàng
 洪钟: hóng zhōng
@@ -219543,7 +219543,7 @@
 浑捶自武: hún chuí zì wǔ
 浑敦: hún dūn
 浑敦氏: hún dūn shì
-浑朴: hún piáo
+浑朴: hún pǔ
 浑杂: hún zá
 浑楞: hún léng
 浑殽: hún yáo
@@ -224515,9 +224515,9 @@
 清邵: qīng shào
 清郎: qīng láng
 清都: qīng dōu
-清都紫府: qīng dōu zǐ fǔ
-清都紫微: qīng dōu zǐ wēi
-清都绛阙: qīng dōu jiàng què
+清都紫府: qīng dū zǐ fǔ
+清都紫微: qīng dū zǐ wēi
+清都绛阙: qīng dū jiàng què
 清酌: qīng zhuó
 清酎: qīng zhòu
 清酒: qīng jiǔ
@@ -226784,7 +226784,7 @@
 漫道: màn dào
 漫长: màn cháng
 漫骂: màn mà
-漯河: tà hé
+漯河: luò hé
 漯河市: luò hé shì
 漱口: shù kǒu
 漱口水: shù kǒu shuǐ
@@ -239480,7 +239480,7 @@
 玄卿: xuán qīng
 玄卿大帝: xuán qīng dà dì
 玄厉: xuán lì
-玄参: xuán cān
+玄参: xuán shēn
 玄及: xuán jí
 玄友: xuán yǒu
 玄发: xuán fā
@@ -261890,7 +261890,7 @@
 砒霜: pī shuāng
 研习: yán xí
 研云: yán yún
-研京练都: yán jīng liàn dōu
+研京练都: yán jīng liàn dū
 研修: yán xiū
 研修员: yán xiū yuán
 研修班: yán xiū bān
@@ -269915,7 +269915,7 @@
 秦栈: qín zhàn
 秦树楚天: qín shù chǔ tiān
 秦桥: qín qiáo
-秦桧: qín guì
+秦桧: qín huì
 秦梁: qín liáng
 秦椒: qín jiāo
 秦楼: qín lóu
@@ -277567,8 +277567,8 @@
 简末: jiǎn mò
 简本: jiǎn běn
 简札: jiǎn zhá
-简朴: jiǎn piáo
-简朴地: jiǎn piáo de
+简朴: jiǎn pǔ
+简朴地: jiǎn pǔ de
 简材: jiǎn cái
 简板: jiǎn bǎn
 简板对: jiǎn bǎn duì
@@ -280604,7 +280604,7 @@
 素木床: sù mù chuáng
 素未谋面: sù wèi móu miàn
 素札: sù zhá
-素朴: sù piáo
+素朴: sù pǔ
 素材: sù cái
 素来: sù lái
 素构: sù gòu
@@ -283314,7 +283314,7 @@
 纯文本: chún wén běn
 纯明: chún míng
 纯服: chún fú
-纯朴: chún piáo
+纯朴: chún pǔ
 纯束: tún shù
 纯棉: chún mián
 纯正: chún zhèng
@@ -285135,7 +285135,7 @@
 绑匪: bǎng fěi
 绑定: bǎng dìng
 绑带: bǎng dài
-绑扎: bǎng zhā
+绑扎: bǎng zā
 绑扎所: bǎng zhā suǒ
 绑拖: bǎng tuō
 绑架: bǎng jià
@@ -295197,7 +295197,7 @@
 肥嫩: féi nèn
 肥实: féi shí
 肥家: féi jiā
-肥差: féi chà
+肥差: féi chāi
 肥己: féi jǐ
 肥庶: féi shù
 肥张: féi zhāng
@@ -309406,7 +309406,7 @@
 薄绸: báo chóu
 薄胎瓷器: bó tāi cí qì
 薄脆: báo cuì
-薄膜: báo mó
+薄膜: bó mó
 薄膜地: báo mó de
 薄荷: bò hé
 薄荷油: bò he yóu
@@ -309449,7 +309449,7 @@
 薪水: xīn shuǐ
 薪火相传: xīn huǒ xiāng chuán
 薪炭林: xīn tàn lín
-薪给: xīn gěi
+薪给: xīn jǐ
 薪资: xīn zī
 薪酬: xīn chóu
 薪金: xīn jīn
@@ -319981,7 +319981,7 @@
 解水: jiě shuǐ
 解池: xiè chí
 解沮: jiě jǔ
-解法: xiè fǎ
+解法: jiě fǎ
 解注: jiě zhù
 解泰: jiě tài
 解泽: jiě zé
@@ -325971,7 +325971,7 @@
 诚明: chéng míng
 诚是: chéng shì
 诚服: chéng fú
-诚朴: chéng piáo
+诚朴: chéng pǔ
 诚欵: chéng kuǎn
 诚款: chéng kuǎn
 诚正: chéng zhèng
@@ -328769,7 +328769,7 @@
 调查记者: diào chá jì zhě
 调校: tiáo jiào
 调格: diào gé
-调档: tiáo dàng
+调档: diào dàng
 调梅: diào méi
 调欺: diào qī
 调正: tiáo zhèng
@@ -334064,8 +334064,8 @@
 质昧: zhì mèi
 质暗: zhì àn
 质木: zhì mù
-质朴: zhì piáo
-质朴地: zhì piáo de
+质朴: zhì pǔ
+质朴地: zhì pǔ de
 质桓: zhì huán
 质桷: zhì jué
 质检: zhì jiǎn
@@ -341150,7 +341150,7 @@
 跑业务: pǎo yè wù
 跑买卖: pǎo mǎi mài
 跑了和尚跑不了寺: pǎo le hé shàng pǎo bù le sì
-跑了和尚跑不了庙: pǎo le hé shàng pǎo bù le miào
+跑了和尚跑不了庙: pǎo le hé shàng pǎo bù liǎo miào
 跑五方: pǎo wǔ fāng
 跑交通: pǎo jiāo tōng
 跑付儿: pǎo fù ér
@@ -350559,7 +350559,7 @@
 还差: hái chà
 还帅: hái shuài
 还师: hái shī
-还帐: hái zhàng
+还帐: huán zhàng
 还带: hái dài
 还席: huán xí
 还年: hái nián
@@ -350590,7 +350590,7 @@
 还拜: hái bài
 还挚: hái zhì
 还揖: hái yī
-还政: hái zhèng
+还政: huán zhèng
 还敬: hái jìng
 还旅: hái lǚ
 还旆: hái pèi
@@ -350615,7 +350615,7 @@
 还檄: hái xí
 还欠: hái qiàn
 还欵: hái kuǎn
-还款: hái kuǎn
+还款: huán kuǎn
 还正: hái zhèng
 还步: hái bù
 还殿: hái diàn
@@ -350652,7 +350652,7 @@
 还璧: hái bì
 还甜甜地: hái tián tián de
 还生: hái shēng
-还田: hái tián
+还田: huán tián
 还白: hái bái
 还盖: hái gài
 还目: hái mù
@@ -356414,13 +356414,13 @@
 通道侗族自治县: tōng dào dòng zú zì zhì xiàn
 通道县: tōng dào xiàn
 通邑: tōng yì
-通邑大都: tōng yì dà dōu
+通邑大都: tōng yì dà dū
 通邮: tōng yóu
 通邻: tōng lín
 通都: tōng dū
-通都大埠: tōng dōu dà bù
+通都大埠: tōng dū dà bù
 通都大邑: tōng dū dà yì
-通都巨邑: tōng dōu jù yì
+通都巨邑: tōng dū jù yì
 通鄽: tōng chán
 通配符: tōng pèi fú
 通酬: tōng chóu
@@ -362730,7 +362730,7 @@
 都是那么地: dōu shì nà me de
 都更案: dū gēng àn
 都来: dōu lái
-都柏林: dōu bó lín
+都柏林: dū bó lín
 都柱: dū zhù
 都根主儿: dōu gēn zhǔ ér
 都根主子: dōu gēn zhǔ zi
@@ -364412,7 +364412,7 @@
 醇懿: chún yì
 醇旨: chún zhǐ
 醇明: chún míng
-醇朴: chún piáo
+醇朴: chún pǔ
 醇正: chún zhèng
 醇洁: chún jié
 醇浇: chún jiāo
@@ -365201,7 +365201,7 @@
 释軷: shì bá
 释迦: shì jiā
 释迦佛: shì jiā fó
-释迦牟尼: shì jiā mù ní
+释迦牟尼: shì jiā móu ní
 释迦牟尼佛: shì jiā móu ní fó
 释道: shì dào
 释部: shì bù
@@ -365752,7 +365752,7 @@
 重梓: zhòng zǐ
 重械: zhòng xiè
 重棼: zhòng fén
-重楼: zhòng lóu
+重楼: chóng lóu
 重楼金线: zhòng lóu jīn xiàn
 重榇: zhòng chèn
 重橑: zhòng lǎo
@@ -365921,7 +365921,7 @@
 重组家庭: chóng zǔ jiā tíng
 重终: zhòng zhōng
 重结: zhòng jié
-重结晶: zhòng jié jīng
+重结晶: chóng jié jīng
 重编: chóng biān
 重罗: zhòng luó
 重罗面: zhòng luó miàn
@@ -365952,7 +365952,7 @@
 重苍: zhòng cāng
 重英: zhòng yīng
 重茧: chóng jiǎn
-重茬: zhòng chá
+重茬: chóng chá
 重茵: zhòng yīn
 重荐: zhòng jiàn
 重荷: zhòng hè
@@ -365973,7 +365973,11 @@
 重袭: zhòng xí
 重裀: chóng yīn
 重裀列鼎: chóng yīn liè dǐng
-重装: zhòng zhuāng
+重装: chóng zhuāng
+重装备: zhòng zhuāng bèi
+重装步兵: zhòng zhuāng bù bīng
+重装甲: zhòng zhuāng jiǎ
+重装部队: zhòng zhuāng bù duì
 重裘: chóng qiú
 重裯: zhòng dāo
 重褥: zhòng rù
@@ -366000,7 +366004,8 @@
 重讬: zhòng tuō
 重训: zhòng xùn
 重议: zhòng yì
-重设: zhòng shè
+重设: chóng shè
+重设备: zhòng shè bèi
 重访: chóng fǎng
 重评: chóng píng
 重译: chóng yì
@@ -373689,7 +373694,7 @@
 长期性: cháng qī xìng
 长期饭票: cháng qī fàn piào
 长术: cháng shù
-长机: cháng jī
+长机: zhǎng jī
 长材: cháng cái
 长材小试: cháng cái xiǎo shì
 长材茂学: cháng cái mào xué
@@ -397299,7 +397304,7 @@
 马尼拉: mǎ ní lā
 马尼拉大学: mǎ ní lā dà xué
 马尼拉麻: mǎ ní lā má
-马尾: mǎ yǐ
+马尾: mǎ wěi
 马尾军港: mǎ wěi jūn gǎng
 马尾区: mǎ wěi qū
 马尾巴: mǎ yǐ bā
@@ -406242,7 +406247,7 @@
 鸿郄陂: hóng xì bēi
 鸿都: hóng dōu
 鸿都之事: hóng dōu zhī shì
-鸿都买第: hóng dōu mǎi dì
+鸿都买第: hóng dū mǎi dì
 鸿都学: hóng dōu xué
 鸿都客: hóng dōu kè
 鸿都少君: hóng dōu shǎo jūn
